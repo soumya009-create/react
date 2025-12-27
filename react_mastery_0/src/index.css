@@ -1,0 +1,17 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+html,body{
+  height: 100vh;
+  width: 100vw;
+  background-color: black;
+}
+.nav{
+  height:50px;
+  width: 100%;
+  background-color: #476cba;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
